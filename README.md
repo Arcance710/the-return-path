@@ -1,6 +1,6 @@
 # 归路：从工具到长期集合
 
-[阅读与使用许可](LICENSE.md)
+[阅读与使用许可](LICENSE.md) · [动手试试：个人 AI 交接测试 v0.1](supplements/agent-handoff-test.md)
 
 > 阅读说明：以下保留 2026-10-01 第一版正文。新增 [2026-10-14 增补：关系集合、递归自我改进与跨代智能传承](supplements/2026-10-14-assemblages-and-inheritance.md)，继续讨论不可失函数、去 Luna 化、道德地位与安全边界。
 
